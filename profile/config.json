@@ -1,0 +1,46 @@
+{
+  "username": "Alirezazxi",
+  "headerName": "ALIREZA",
+  "fullName": "Alireza Abbaszadeh",
+  "role": "Civil Engineer & Software Engineer",
+  "tagline": "Bridging engineering, technology & software development",
+  "location": "Iran",
+  "photo": { "file": "avatar.jpg", "crop": { "left": 0.10, "top": 0.14, "size": 0.52 } },
+  "about": [
+    { "message": "building PadExplorer: offline file manager & storage analyzer", "when": "today" },
+    { "message": "learning: automating Telegram content with n8n", "when": "this week" },
+    { "message": "shipped YouTube PlayList Downloader (8K, yt-dlp + FFmpeg)", "when": "last month" },
+    { "message": "civil engineer started shipping Android & Windows apps", "when": "2026" }
+  ],
+  "stack": [
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Compose", "icon": "jetpackcompose" },
+    { "name": "Android", "icon": "android" },
+    { "name": "Material 3", "icon": "materialdesign" },
+    { "name": "Studio", "icon": "androidstudio" },
+    { "name": "Gradle", "icon": "gradle" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "WPF", "icon": "wpf" },
+    { "name": "FFmpeg", "icon": "ffmpeg" },
+    { "name": "yt-dlp", "icon": "ytdlp" },
+    { "name": "Shizuku", "icon": "shizuku" },
+    { "name": "n8n", "icon": "n8n" },
+    { "name": "Telegram", "icon": "telegram" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    { "name": "PadExplorer", "url": "https://github.com/Alirezazxi/PadExplorer", "description": "Offline-first Android file manager & storage analyzer for HyperOS/MIUI. Reads Android/data without root via Shizuku.", "language": "Kotlin", "tags": ["shizuku", "rtl", "compose"] },
+    { "name": "YouTube-PlayList-Downloader", "url": "https://github.com/Alirezazxi/YouTube-PlayList-Downloader", "description": "Android YouTube video & playlist downloader up to 8K, with MP3/M4A extraction and smart queue.", "language": "Kotlin", "tags": ["yt-dlp", "ffmpeg", "android"] },
+    { "name": "Aparat-PlayList-Downloader", "url": "https://github.com/Alirezazxi/Aparat-PlayList-Downloader", "description": "Windows WPF downloader for Aparat videos & playlists with pause/resume and FA/EN UI.", "language": "C#", "tags": ["wpf", "windows", "persian"] },
+    { "name": "Aparat-Android", "url": "https://github.com/Alirezazxi/Aparat-PlayList-Downloader-Android-", "description": "Android app for Aparat videos & playlists: quality picker, resumable downloads, bilingual UI.", "language": "Kotlin", "tags": ["material3", "android", "persian"] }
+  ],
+  "links": [
+    { "label": "GitHub", "handle": "@Alirezazxi", "url": "https://github.com/Alirezazxi", "icon": "github" },
+    { "label": "Telegram", "handle": "@Alirezazxi", "url": "https://t.me/Alirezazxi", "icon": "telegram" },
+    { "label": "Channel", "handle": "@structurese", "url": "https://t.me/structurese", "icon": "telegram" },
+    { "label": "Email", "handle": "Say hello", "url": "mailto:alirezaabbaszadehwork@gmail.com", "icon": "gmail" }
+  ],
+  "languageColors": { "Kotlin": 0, "C#": 1, "Batchfile": 2, "AIDL": 3 }
+}
