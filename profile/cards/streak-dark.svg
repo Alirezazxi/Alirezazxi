@@ -399,6 +399,7 @@ text{font-family:'JBM',ui-monospace,monospace;}
 <rect class="a pop" style="animation-delay:1.43s" x="872" y="142" width="13" height="13" rx="3" fill="#24100F"/>
 <rect class="a pop" style="animation-delay:1.44s" x="872" y="158" width="13" height="13" rx="3" fill="#24100F"/>
 <rect class="a pop" style="animation-delay:1.45s" x="872" y="174" width="13" height="13" rx="3" fill="#24100F"/>
+<rect class="a pop" style="animation-delay:1.46s" x="872" y="190" width="13" height="13" rx="3" fill="#24100F"/>
 <text x="930" y="110" font-size="30" font-weight="700" fill="#E1141A" text-anchor="start" class="a fade" style="animation-delay:1.2s">40</text>
 <text x="1040" y="102" font-size="15" font-weight="700" fill="#FBF3EC" text-anchor="start" class="a fade" style="animation-delay:1.3s">contributions</text>
 <text x="1040" y="122" font-size="13" font-weight="400" fill="#A98F8B" text-anchor="start" class="a fade" style="animation-delay:1.35s">in the last year</text>
